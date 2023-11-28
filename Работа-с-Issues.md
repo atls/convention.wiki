@@ -18,6 +18,6 @@ Issues — это место где мы обсуждаем всю важную 
 
 Поэтому ***очень желательно***, чтобы Issues не оставались без лейблов. Список доступных лейблов доступен с правой стороны Issue, заголовок Labels:
 
-![add label](https://docs.github.com/assets/cb-29833/images/help/issues/labels-drop-down.png)
+![add label](https://github.com/atls/convention/assets/3940885/79fe415f-f1bd-432c-bb2e-6134f3d71402)
 
 [Управление Лейблами на GitHub Docs](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels)
