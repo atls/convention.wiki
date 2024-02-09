@@ -12,9 +12,9 @@
 
 # Какие бывают тесты
 
-- Unit: тест некой единицы кодовой базы. Напр., функцию, хук, UI компонент.
-- Integration: тест нескольких единиц кодовой базы и их взаимная работа. Напр., фрагменты.
-- e2e (End to end): тест процесса или сценария использования приложения. Напр., страница регистрации тестируется так:
+- **Unit**: тест некой единицы кодовой базы. Напр., функцию, хук, UI компонент.
+- **Integration**: тест нескольких единиц кодовой базы и их взаимная работа. Напр., фрагменты.
+- **e2e (End to end)**: тест процесса или сценария использования приложения. Напр., страница регистрации тестируется так:
   - попадание на страницу
   - ввод логина/пароля
   - получение сообщения о валидности/невалидности введенных данных
@@ -173,6 +173,64 @@ describe('Progress component', () => {
 
     // Проверяем что наш компонент при заданных пропсах имеет в стилях значение из темы.
     expect(progressBar).toHaveStyleRule('background-color', theme.colors[testColor])
+  })
+})
+```
+
+Рассмотрим другой пример уже с действием, т.е. с кликом.
+
+Тут мы тестируем тултип. Он рендерится при клике по элементу, к которому прикреплен:
+
+![image](https://github.com/atls/convention/assets/44067768/1d2ebbf5-8b6d-4cf1-9175-f6c9e40fc853)
+
+Наша цель теста:
+- проверить верстку, стили
+- проверить функционал - рендер по триггеру (клик, ховер)
+
+```tsx
+/**
+ * @jest-environment jsdom
+ */
+
+import { RenderResult }  from '@testing-library/react'
+import { fireEvent }     from '@testing-library/react'
+import { act }           from '@testing-library/react'
+import { render }        from '@testing-library/react'
+
+import React             from 'react'
+
+import { ThemeProvider } from '@ui/theme'
+
+import { Tooltip }       from './tooltip.component'
+
+type CustomRender = (element: React.ReactNode | React.ReactNode[]) => RenderResult
+
+// 
+global.ResizeObserver = jest.fn().mockImplementation(() => ({
+  observe: jest.fn(),
+  unobserve: jest.fn(),
+  disconnect: jest.fn(),
+}))
+
+const customRender: CustomRender = (element) => render(<ThemeProvider>{element}</ThemeProvider>)
+
+describe('Tooltip component', () => {
+  it('renders with text', async () => {
+    const { findByText, getByText } = customRender(
+      <Tooltip trigger='hover' container={<span>Tooltip text</span>}>
+        <span>Click me</span>
+      </Tooltip>
+    )
+
+    const triggerSpan = getByText('Click me')
+
+    expect(triggerSpan).toBeTruthy()
+
+    act(() => fireEvent.click(triggerSpan))
+
+    const tooltipText = await findByText('Tooltip text')
+
+    expect(tooltipText).toBeTruthy()
   })
 })
 ```
