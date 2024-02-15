@@ -71,7 +71,7 @@ module.exports = {
 
 ## Как пишем тесты
 
-### Пример `Unit`-теста: компонент прогрессабара
+### Пример `Unit`-теста: компонент прогрессбара
 
 ![image](https://github.com/atls/convention/assets/44067768/080b226e-72dd-4084-badc-2ad8fe4f7afb)
 
