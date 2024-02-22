@@ -5,6 +5,7 @@
 ### Работа с Github
 - [Основы работы с GitHub](https://github.com/atls/convention/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B-%D1%81-GitHub)
 - [Работа с Issues](https://github.com/atls/convention/wiki/Issues)
+- [Работа с Milestones](https://github.com/atls/convention/wiki/Milestones)
 - [Работа с Rebase](https://github.com/atls/convention/wiki/Rebase)
 - [Работа с Pull Requests](https://github.com/atls/convention/wiki/Pull-Requests)
 
