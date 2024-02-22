@@ -33,3 +33,16 @@ Issues — это место где мы обсуждаем всю важную 
 #### Пример заполнения
 
 ![image](https://github.com/atls/convention/assets/44067768/a644dd11-4fa5-4526-902c-d17c00dd2c28)
+
+### Правила работы с `Issues`
+
+#### Обязательно:
+
+1. Каждая `Issue` должна быть оформлена по шаблону - баг, фича, chore, documentation и т.д. Обычно в наших репозиториях идут шаблоны. Если нет, можно взять
+    1. [`Templates`](https://github.com/atls-lab/template/tree/master/.github/ISSUE_TEMPLATE)
+    2. [`Tools`](https://github.com/atls/tools/tree/master/.github/ISSUE_TEMPLATE)
+2. `Issue` обязательно должна быть привязана к `Milestone`. Если нужного нет - создать, проставить сроки.
+3. Если в проекте есть `Project` - связать и указать статус.
+
+#### Опционально:
+1. Если работа по `Issue` начата, но не завершена, а рабочий день закончился или вам надо переключиться на другую задачу - необходимо комментарием описать текущий прогресс и дальнейшие планы. [Пример](https://github.com/delta-doc/web/issues/325#issuecomment-1944131496)
