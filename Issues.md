@@ -21,3 +21,15 @@ Issues — это место где мы обсуждаем всю важную 
 ![add label](https://github.com/atls/convention/assets/3940885/79fe415f-f1bd-432c-bb2e-6134f3d71402)
 
 [Управление Лейблами на GitHub Docs](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels)
+
+### `Milestones`
+
+Майлстоун - это цель, этап в текущей работе, который объединяет в себе `issues` и `pull request`. С его помощью мы можем:
+- разбить проект на куски, по доменам или фичам (логическим блокам)
+- каждому куску назначить таски и сроки
+
+Майлстоун позволит контролировать прогресс выполнения задач, а так же сопоставлять текущую ситуацию с планом по срокам.
+
+#### Пример заполнения
+
+![image](https://github.com/atls/convention/assets/44067768/a644dd11-4fa5-4526-902c-d17c00dd2c28)
