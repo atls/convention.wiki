@@ -9,3 +9,5 @@
 #### Пример заполнения
 
 ![image](https://github.com/atls/convention/assets/44067768/a644dd11-4fa5-4526-902c-d17c00dd2c28)
+
+[Документация по Milestones на GitHub Docs](https://docs.github.com/ru/issues/using-labels-and-milestones-to-track-work/about-milestones)
