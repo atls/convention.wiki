@@ -14,7 +14,7 @@ Issues — это место где мы обсуждаем всю важную 
 1. Каждая `Issue` должна быть оформлена по шаблону - баг, фича, chore, documentation и т.д. Обычно в наших репозиториях идут шаблоны. Если нет, можно взять
     1. [`Templates`](https://github.com/atls-lab/template/tree/master/.github/ISSUE_TEMPLATE)
     2. [`Tools`](https://github.com/atls/tools/tree/master/.github/ISSUE_TEMPLATE)
-2. `Issue` обязательно должна быть привязана к `Milestone`. Если нужного нет - создать, проставить сроки. [Наши правила работы с ними](https://github.com/atls/convention/wiki/Milestones)
+2. `Issue` должна быть привязана к `Milestone`, если подходящий есть. Если нужного нет и `Milestone` имеет смысл создавать для группировки задач - создать, проставить сроки. [Наши правила работы с ними](https://github.com/atls/convention/wiki/Milestones)
 3. Если в проекте есть `Project` - связать и указать статус.
 
 #### Опционально:
