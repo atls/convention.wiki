@@ -18,6 +18,7 @@
 - [Фетчинг данных](https://github.com/atls/convention/wiki/%D0%A4%D0%B5%D1%82%D1%87%D0%B8%D0%BD%D0%B3-%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85)
 - [Мемоизация `React`](https://github.com/atls/convention/wiki/Мемоизация-%60React%60)
 - [Frontend coverage](https://github.com/atls/convention/wiki/Frontend-Coverage)
+- [DevOps](https://github.com/atls/convention/wiki/DevOps)
 
 ### Советы и полезные практики
 - [Как просить о помощи чтобы тебя поняли и помогли](https://github.com/atls/convention/wiki/%D0%9A%D0%B0%D0%BA-%D0%BF%D1%80%D0%BE%D1%81%D0%B8%D1%82%D1%8C-%D0%BE-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D0%B8-%D1%87%D1%82%D0%BE%D0%B1%D1%8B-%D1%82%D0%B5%D0%B1%D1%8F-%D0%BF%D0%BE%D0%BD%D1%8F%D0%BB%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%BC%D0%BE%D0%B3%D0%BB%D0%B8)
