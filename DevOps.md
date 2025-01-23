@@ -6,8 +6,8 @@
 
    ```hcl
    resource "gpg_private_key" "fluxcd" {
-     name     = "r46-fluxcd[bot]"
-     email    = "181459160+r46-fluxcd[bot]@users.noreply.github.com"
+     name     = "fluxcd[bot]"
+     email    = "XXXXXXXX+fluxcd[bot]@users.noreply.github.com"
      rsa_bits = 4096
    }
    ```
