@@ -9,7 +9,7 @@
 Для обеспечения безопасности всех используемых ресурсов команды мы используем [2FA](https://habr.com/ru/companies/1cloud/articles/277901/)
 - Настраиваем 2FA через Яндекс Ключ
 - [Android](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://play.google.com/store/apps/details%3Fid%3Dru.yandex.key%26hl%3Dru&ved=2ahUKEwjugMex5bKMAxUXGxAIHY-VHx0QFnoECAoQAQ&usg=AOvVaw19-9fArNUXihz8LSbLoq6w)
-- [iOS](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/ru/app/%25D1%258F%25D0%25BD%25D0%25B4%25D0%25B5%25D0%25BA%25D1%2581-%25D0%25BA%25D0%25BB%25D1%258E%25D1%2587-%25D0%25B2%25D0%25B0%25D1%2588%25D0%25B8-%25D0%25BF%25D0%25B0%25D1%2580%25D0%25BE%25D0%25BB%25D0%25B8/id957324816&ved=2ahUKEwjmtOa75bKMAxVtIRAIHZZ6O-sQFnoECAoQAQ&usg=AOvVaw20IZfxBrpZly-XfOLn9IOk)
+- [iOS](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://apps.apple.com/ru/app/%25D1%258F%25D0%25BD%25D0%25B4%25D0%25B5%25D0%25BA%25D1%2581-%25D0%25BA%25D0%25BB%25D1%258E%25D1%2587-%25D0%25B2%25D0%25B0%25D1%2588%25D0%25B8-%25D0%25BF%25D0%25B0%25D1%2580%25D0%25BE%25D0%25BB%25D0%25B8/id957324816&ved=2ahUKEwjmtOa75bKMAxVtIRAIHZZ6O-sQFnoECAoQAQ&usg=AOvVaw20IZfxBrpZly-XfOLn9IOk) ([альтернатива с синхронизацией по iCloud](https://raivo-otp.com))
 
 > [!TIP]
 > Почему Яндекс Ключ, а не, скажем, Google Authenticator? Да всё просто, Яндекс Ключ позволяет сохранять резервные копии, на случай замены устройства, защищая их вашим паролём, в то время, как Google просто снесёт все ваши данные, без возможности их переноса
