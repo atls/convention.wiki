@@ -1,5 +1,3 @@
-# Daily Process
-
 Мы не практикуем классические созвоны "стендапов". Вместо этого используется **асинхронная система отчетов** — *DSM (Daily Standup Meetings)*, автоматизированная через GitHub.
 
 ## DSM (Daily Standup Meetings)
