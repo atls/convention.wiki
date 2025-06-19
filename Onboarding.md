@@ -5,8 +5,6 @@
 > [!TIP]
 > Рекомендуем сразу настроить [Passkey](https://docs.github.com/en/authentication/authenticating-with-a-passkey/signing-in-with-a-passkey) — так ты избавишься от постоянного ввода логина и пароля.
 
----
-
 ## 2FA
 
 Без двухфакторки — никуда. Мы защищаем все ресурсы команды, поэтому включаем [2FA](https://habr.com/ru/companies/1cloud/articles/277901/).
@@ -18,8 +16,6 @@
 > [!TIP]
 > Почему Яндекс, а не Google Authenticator? Потому что Яндекс умеет делать бэкапы ключей и восстанавливать их при замене устройства. Google — нет.
 
----
-
 ## Keys
 
 - Настраиваем [SSH](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
@@ -27,8 +23,6 @@
 > [!TIP] 
 > Рекомендуем клиент — [GPGTools](https://gpgtools.org)
 - Проверяем [подпись коммита](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
-
----
 
 ## Accounts
 
@@ -47,7 +41,7 @@
 ### Telegram/Discord
 
 > [!WARNING]
-> Discord заблокирован на территории РФ. Вам понадобится VPN.
+> Discord заблокирован на территории РФ. Вам понадобится [VPN](https://github.com/AdguardTeam/AdGuardVPNForMac/releases).
 
 - Имя и фамилия — латиницей
 
@@ -58,7 +52,6 @@
 
 - Имя и фамилия — латиницей
 
----
 
 ## Почта
 
@@ -71,9 +64,3 @@
 ### Linux
 
 Рекомендуем [Thunderbird](https://www.thunderbird.net/ru/) — работает аналогично, с возможностью расширений (пока не требовались).
-
----
-
-## Новости
-
-Подписываемся на [канал ATLS](https://t.me/atls_lab) — туда скидываем полезности, апдейты и иногда мемы.
