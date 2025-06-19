@@ -46,7 +46,7 @@
 
 ### Telegram/Discord
 
-> [!IMPORTANT]
+> [!WARNING]
 > Discord заблокирован на территории РФ. Вам понадобится VPN.
 
 - Имя и фамилия — латиницей
