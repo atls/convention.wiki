@@ -5,7 +5,6 @@
 > [!TIP]
 > Рекомендуем сразу настроить [Passkey](https://docs.github.com/en/authentication/authenticating-with-a-passkey/signing-in-with-a-passkey) — так ты избавишься от постоянного ввода логина и пароля.
 
----
 
 ## 🔐 2FA
 
@@ -18,7 +17,6 @@
 > [!TIP]
 > Почему Яндекс, а не Google Authenticator? Потому что Яндекс умеет делать бэкапы ключей и восстанавливать их при замене устройства. Google — нет.
 
----
 
 ## 🔑 Keys
 
@@ -28,7 +26,6 @@
 > Рекомендуем клиент — [GPGTools](https://gpgtools.org)
 - Проверяем [подпись коммита](https://docs.github.com/en/authentication/managing-commit-signature-verification/signing-commits)
 
----
 
 ## 🧑‍💼 Accounts
 
@@ -58,7 +55,6 @@
 
 - Имя и фамилия — латиницей
 
----
 
 ## 📫 Почта
 
