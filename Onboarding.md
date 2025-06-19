@@ -44,7 +44,10 @@
 - В Bio: `@atls`
 - Включаем [`Include private contributions on my profile`](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/managing-contribution-settings-on-your-profile/showing-your-private-contributions-and-achievements-on-your-profile)
 
-### Telegram
+### Telegram/Discord
+
+> [!IMPORTANT]
+> Discord заблокирован на территории РФ. Вам понадобится VPN.
 
 - Имя и фамилия — латиницей
 
